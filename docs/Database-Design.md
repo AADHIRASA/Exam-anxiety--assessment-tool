@@ -1,7 +1,7 @@
 # Database Design!
 
 
-# Why SQLite
+# SQLite
 
 I used SQLite because it was the easiest option. It doesn't need a server or any setup. The whole database is just one file called `anxiety.db` with the rest of the project. Since this project is pretty small it was more than enough. I had already used SQLite in CS50x for the Finance problem set so I already knew how it worked.
 
@@ -34,7 +34,7 @@ CREATE TABLE responses (
 );
 ```
 
-## How the Database Is Used
+##  The Database  Used
 
 * **When someone submits the form:** I add the five answers into the database as one new row using an `INSERT` query. I use parameterized queries so people can't try SQL injection.
 
