@@ -4,7 +4,6 @@
 
 **https://aadhirasa.pythonanywhere.com**
 
-## Hosting Service Used
 
 I used PythonAnywhere's free Beginner plan because it works really well with Python and Flask. Unlike some other free hosting websites it keeps the SQLite database even if the website gets paused. That was important because I wanted the number of submissions to keep increasing instead of getting reset.
 
@@ -22,7 +21,7 @@ I used PythonAnywhere's free Beginner plan because it works really well with Pyt
 6. Made the `responses` table again on the server because `anxiety.db` isn't on GitHub. It's in `.gitignore` so it doesn't get uploaded.
 7. Reloaded the website and tested if everything was working.
 
-## Problems I Ran Into
+## Problems faced
 
 * PythonAnywhere replaced my `app.py` with its own Hello World file when I first made the web app. I fixed it by running `git checkout -- app.py` to get my file back.
 

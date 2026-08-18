@@ -4,7 +4,7 @@
 
 Much of the coding on this project wasn't writing something new but rather it was figuring out why something wasn't working and fixing it. Here are the main challenges faced and how each one was rectified
 
-# 1. Getting the Logic Right in Python
+# 1. Figuring out the code flow in Python
 
 The scoring logic broke a few times because of how Python has the black spaces in the start of the code. Once I could understand it better, the scoring worked.
 
