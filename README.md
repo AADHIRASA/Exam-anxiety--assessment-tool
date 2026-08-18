@@ -16,7 +16,7 @@ The questions asked:
 4. How often have you lost confidence due to exam anxiety
 5. How often has anxiety affected your studies before exams
 
-You can answer the question from a scale of 1 (Not really) to 5 (Absolutely)
+You can answer each question on a scale of 1 to 5, where 1 means "never" and 5 means "always".
 
 Score system:
 
@@ -42,12 +42,12 @@ How do you Run This Project?
 
 Live Deployment
 https://aadhirasa.pythonanywhere.com
-See docs/Deployment-Guide.docx for complete details
+See docs/Deployment-Guide.md for complete details
 
 Project Status Right now:
 
 The main functionality is finished. The form collects answers, saves them to a database, calculates the score, shows feedback, and shows the user count. The app is customised and deployed to a public link.
-Right now 135 students have used this tool.
+Right now 142 students have used this tool.
 
 Background
-Built after completing CS50x (from Harvard), as a personal project to apply what was learned.
+Built after completing CS50x (from Harvard), as a personal project to apply what was learned.See the docs folder for full documentation, including challenges faced, testing, database design, screenshots and a demo video, and the problem statement behind this project.
