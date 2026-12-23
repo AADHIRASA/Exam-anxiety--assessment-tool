@@ -47,7 +47,7 @@ See docs/Deployment-Guide.md for complete details
 Project Status Right now:
 
 The main functionality is finished. The form collects answers, saves them to a database, calculates the score, shows feedback, and shows the user count. The app is customised and deployed to a public link.
-Right now 142 students have used this tool.
+The tool has received 150 responses as of December 2026. The live count is shown on the website.
 
 Background
 Built after completing CS50x (from Harvard), as a personal project to apply what was learned.See the docs folder for full documentation, including challenges faced, testing, database design, screenshots and a demo video, and the problem statement behind this project.
