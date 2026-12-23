@@ -20,7 +20,7 @@ You can answer each question on a scale of 1 to 5, where 1 means "never" and 5 m
 
 Score system:
 
-The average values from each input is taken and then classified into seperate ranges
+The average value of the inputs is taken and then classified into separate ranges
 - 1.0 – 2.3: Low anxiety
 - 2.4 – 3.6: Moderate anxiety
 - 3.7 – 5.0: High anxiety
@@ -50,4 +50,4 @@ The main functionality is finished. The form collects answers, saves them to a d
 The tool has received 150 responses as of December 2026. The live count is shown on the website.
 
 Background
-Built after completing CS50x (from Harvard), as a personal project to apply what was learned.See the docs folder for full documentation, including challenges faced, testing, database design, screenshots and a demo video, and the problem statement behind this project.
+Built after completing CS50x (from Harvard), as a personal project to apply what was learned. See the docs folder for full documentation, including challenges faced, database design, screenshots and a demo video, and the problem statement behind this project.
