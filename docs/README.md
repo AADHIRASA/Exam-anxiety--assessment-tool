@@ -18,8 +18,9 @@ Each question is answered by selecting one option from a fixed scale of 1 (never
 
 ## Scoring
 
-The average of all 5 selected values is calculated and mapped to one of three feedback bands:
 
+
+The average value of the inputs is taken and then classified into separate ranges
 - 1.0 – 2.3: Low anxiety
 - 2.4 – 3.6: Moderate anxiety
 - 3.7 – 5.0: High anxiety
@@ -51,4 +52,4 @@ Core functionality is complete: the form collects answers, saves them to a datab
 
 ## Background
 
-Built after completing Harvard's CS50x, as a personal project to apply what was learned.
+Built after completing CS50x (from Harvard), as a personal project to apply what was learned. See the docs folder for full documentation, including challenges faced, database design, screenshots and a demo video, and the problem statement behind this project.
