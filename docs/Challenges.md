@@ -32,6 +32,5 @@ While adding styling, a file got created in the wrong format (as a folder instea
 # Future Improvements
 
 - Show each person their own answers with their score, not just the final average.
-- Add basic checks so a submission isn't accepted unless every question is answered.
 - Track a person's responses over time, rather than only one time submissions.
 - Move to a hosting plan that doesn't need monthly checkups, if this continues being used in long-term basis
