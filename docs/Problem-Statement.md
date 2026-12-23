@@ -18,8 +18,7 @@ This tool is mainly for students preparing for exams. I first made it with my fr
 
 As of December 2026, the website has **150 submissions** in the database.
 
-This project was never meant for thousands of users. It was made for my classmates and other students around me. The main goal wasn't getting a huge number of users. It was making something people would actually use, and 142 people taking the time to answer the questions shows that they did.
-
+This project was never meant for thousands of users. It was made for my classmates and other students around me. The main goal wasn't getting a huge number of users. It was making something people would actually use, and 150 responses show that they did.
 ## Evidence of Real Use
 
 I shared the live website (`aadhirasa.pythonanywhere.com`) with students directly. Screenshots of the homepage, a completed submission, and the live student count are included with this report to show that the website was actually used by real students and not just tested by me.
